@@ -55,9 +55,12 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdro
 .section-head p{max-width:480px;color:var(--mute);font-size:17px}
 .service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #cdd3ca;border-left:1px solid #cdd3ca}
 .service{position:relative;z-index:0;min-height:250px;padding:clamp(26px,4vw,48px);border-right:1px solid #cdd3ca;border-bottom:1px solid #cdd3ca;transition:transform .28s ease,background-color .28s ease,box-shadow .28s ease}
-.service:hover{z-index:1;transform:scale(1.025);background:#e8eee6;box-shadow:0 14px 32px rgba(32,37,35,.12)}
+.service.active,.service:hover{z-index:1;transform:scale(1.025);background:#324f3c;color:#fff;box-shadow:0 14px 32px rgba(32,37,35,.2)}
 .service .n{display:block;margin-bottom:30px;color:var(--acc);font:500 24px "Cormorant Garamond",Georgia,serif}
 .service h3{margin-bottom:12px;font-size:clamp(28px,3vw,38px)}
+.service h3::after{display:block;width:48px;height:1px;margin-top:12px;background:var(--acc);content:"";transition:width .28s ease,background-color .28s ease}
+.service.active h3::after,.service:hover h3::after{width:100%;background:#d7e3d8}
+.service.active .n,.service.active p,.service:hover .n,.service:hover p{color:#fff}
 .service p{max-width:48ch;color:var(--mute)}
 .cta{padding-block:clamp(64px,9vw,120px);background:var(--acc);color:#fff}
 .cta-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}
@@ -85,7 +88,7 @@ footer a{text-decoration:none}
  .service{min-height:0}
  .service .n{margin-bottom:20px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}.service:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}.service.active,.service:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -139,7 +142,7 @@ footer a{text-decoration:none}
         <p>Her yapının ihtiyaçları farklıdır. Aşağıdaki başlıklar, sermaye mimarisi çalışmalarının temel alanlarını oluşturur.</p>
       </div>
       <div class="service-grid">
-        <article class="service">
+        <article class="service active">
           <span class="n">01</span>
           <h3>Ortaklık Yapıları</h3>
           <p>Ortaklık ve sahiplik ilişkilerinin işletmenin hedefleri doğrultusunda değerlendirilmesi.</p>
@@ -196,6 +199,14 @@ document.querySelectorAll('#menu a').forEach(link=>link.addEventListener('click'
 document.querySelectorAll('#menu>li>button').forEach(button=>button.addEventListener('click',()=>{
   button.parentElement.classList.toggle('open');
 }));
+const serviceGrid=document.querySelector('.service-grid');
+const serviceCards=[...serviceGrid.querySelectorAll('.service')];
+serviceCards.forEach(card=>card.addEventListener('pointerenter',()=>{
+  serviceCards.forEach(item=>item.classList.toggle('active',item===card));
+}));
+serviceGrid.addEventListener('pointerleave',()=>{
+  serviceCards.forEach((card,index)=>card.classList.toggle('active',index===0));
+});
 </script>
 </body>
 </html>

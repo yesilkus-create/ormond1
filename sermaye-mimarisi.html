@@ -44,7 +44,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdro
 .hero h1{max-width:900px;font-size:clamp(56px,9vw,112px)}
 .hero p{max-width:620px;margin-top:22px;font-size:clamp(18px,2vw,22px);line-height:1.5}
 .intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,7vw,100px);align-items:start}
-.eyebrow{margin-bottom:18px;color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--acc);color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .intro h2{font-size:clamp(42px,5.8vw,72px)}
 .intro-copy{padding-top:32px}
 .intro-copy p{margin-bottom:18px;color:var(--mute);font-size:17px}
@@ -54,7 +54,8 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdro
 .section-head h2{font-size:clamp(42px,5.5vw,68px)}
 .section-head p{max-width:480px;color:var(--mute);font-size:17px}
 .service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #cdd3ca;border-left:1px solid #cdd3ca}
-.service{min-height:250px;padding:clamp(26px,4vw,48px);border-right:1px solid #cdd3ca;border-bottom:1px solid #cdd3ca}
+.service{position:relative;z-index:0;min-height:250px;padding:clamp(26px,4vw,48px);border-right:1px solid #cdd3ca;border-bottom:1px solid #cdd3ca;transition:transform .28s ease,background-color .28s ease,box-shadow .28s ease}
+.service:hover{z-index:1;transform:scale(1.025);background:#e8eee6;box-shadow:0 14px 32px rgba(32,37,35,.12)}
 .service .n{display:block;margin-bottom:30px;color:var(--acc);font:500 24px "Cormorant Garamond",Georgia,serif}
 .service h3{margin-bottom:12px;font-size:clamp(28px,3vw,38px)}
 .service p{max-width:48ch;color:var(--mute)}
@@ -84,7 +85,7 @@ footer a{text-decoration:none}
  .service{min-height:0}
  .service .n{margin-bottom:20px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}.service:hover{transform:none}}
 </style>
 </head>
 <body>

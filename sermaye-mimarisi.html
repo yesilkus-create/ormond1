@@ -68,9 +68,26 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdro
 .cta p{margin-top:16px;color:rgba(255,255,255,.75);font-size:17px}
 .cta-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:#fff;color:var(--deep);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}
 .cta-link:hover{background:var(--soft)}
-footer{padding:28px 0;background:#e8eee6;color:#535a57;font-size:13px}
-.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{text-decoration:none}
+footer{background:#e8eee6;color:#535a57;font-size:15px}
+footer.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+footer .logo{height:30px;width:180px;color:var(--ink);margin-bottom:16px}
+.tagline{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;color:var(--ink);font-style:italic;margin-bottom:22px}
+footer h4{font:600 13px Inter,sans-serif;color:#646b68;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding:7px 0;text-decoration:none;color:var(--ink)}
+footer li a:hover{color:var(--acc)}
+.addr{line-height:1.8}
+.addr a{text-decoration:none;white-space:nowrap}
+.addr a:hover{color:var(--acc)}
+.addr span{white-space:nowrap}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c6c4bd;text-decoration:none;font-size:13px;font-weight:600}
+.soc a:hover{border-color:var(--ink)}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #cfcdc6;margin-top:48px;padding-top:22px;font-size:13px;color:#646b68}
+.legal nav{display:flex;gap:18px;flex-wrap:wrap}
+.legal a{text-decoration:none}
+.legal a:hover{color:var(--ink)}
 @media(max-width:960px){
  .menu,.nav-cta{display:none}
  .burger{display:grid;place-items:center;margin-left:auto}
@@ -80,6 +97,8 @@ footer a{text-decoration:none}
  .intro,.section-head{grid-template-columns:1fr}
  .intro-copy{padding-top:0}
  .cta-inner{align-items:flex-start;flex-direction:column}
+ .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fgrid>div:first-child{grid-column:1/-1}
 }
 @media(max-width:600px){
  .hero{min-height:600px;min-height:min(680px,78svh)}
@@ -87,6 +106,7 @@ footer a{text-decoration:none}
  .service-grid{grid-template-columns:1fr}
  .service{min-height:0}
  .service .n{margin-bottom:20px}
+ .fgrid{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}.service.active,.service:hover{transform:none}}
 </style>
@@ -177,11 +197,28 @@ footer a{text-decoration:none}
   </section>
 </main>
 
-<footer>
-  <div class="wrap footer-inner">
-    <span>© 2026 ORMOND. Tüm hakları saklıdır.</span>
-    <a href="mailto:info@ormondhouse.com">info@ormondhouse.com</a>
-    <a href="index.html#top">Ana sayfaya dön &#8594;</a>
+<footer class="band" id="kariyer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="logo" style="height:30px;width:180px" src="img/ormond-logo.svg" alt="ORMOND">
+        <p class="tagline">Built to Endure.</p>
+        <p class="addr">Yapı Kredi Plaza, C Blok<br>Levent, İstanbul, Türkiye<br>Tel: <span>0212 347 47 50</span><br>E-posta: <a href="mailto:info@ormondhouse.com">info@ormondhouse.com</a></p>
+        <div class="soc"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X (Twitter)">X</a></div>
+      </div>
+      <div>
+        <h4>Programlar</h4>
+        <ul><li><a href="#">İşletme Destek Hizmetleri</a></li><li><a href="#">Nitelikli Yatırım Ağı</a></li><li><a href="#">Private Capital Club</a></li><li><a href="#">ORMOND Fellows</a></li></ul>
+      </div>
+      <div>
+        <h4>Özel erişim</h4>
+        <ul><li><a href="#">Mirasını İnşa Et</a></li><li><a href="#">Satılık Finansal Kurumlar</a></li><li><a href="#">Online Ödeme</a></li><li><a href="#">Login</a></li><li><a href="#">Atrium</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 ORMOND. Tüm hakları saklıdır.</span>
+      <nav><a href="#">KVKK</a><a href="#">KVKK – CCTV</a><a href="#">Çerez Politikası</a><a href="#">Gizlilik Politikası</a></nav>
+    </div>
   </div>
 </footer>
 

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ORMOND Gelecek Planlaması: kuşaklar arası geçiş, aile yönetişimi ve uzun vadeli hedefler için bütüncül planlama.">
+<meta name="description" content="ORMOND Gelecek Planlaması: işletmelerin uzun vadeli yönü ve olası gelecek senaryoları için stratejik yol haritası.">
 <title>Gelecek Planlaması | ORMOND</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +66,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdro
 .cta-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}
 .cta h2{max-width:760px;font-size:clamp(40px,5.5vw,68px)}
 .cta p{margin-top:16px;color:rgba(255,255,255,.75);font-size:17px}
-.cta-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:#fff;color:var(--deep);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}
+.cta-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:48px;padding:0 22px;background:#fff;color:var(--deep);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}
 .cta-link:hover{background:var(--soft)}
 footer{background:#e8eee6;color:#535a57;font-size:15px}
 footer.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
@@ -103,9 +103,10 @@ footer li a:hover{color:var(--acc)}
 @media(max-width:600px){
  .hero{min-height:600px;min-height:min(680px,78svh)}
  .hero-content{padding:72px 0}
- .service-grid,.fgrid{grid-template-columns:1fr}
+ .service-grid{grid-template-columns:1fr}
  .service{min-height:0}
  .service .n{margin-bottom:20px}
+ .fgrid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.service{transition:none}.service.active,.service:hover{transform:none}}
 </style>
@@ -116,10 +117,10 @@ footer li a:hover{color:var(--acc)}
     <a class="brand" href="index.html#top" aria-label="ORMOND ana sayfa"><img src="img/ormond-logo.svg" alt="ORMOND"></a>
     <ul class="menu" id="menu">
       <li><button type="button" aria-haspopup="true">Ormond <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-        <ul class="sub"><li><a href="index.html#kurum">Kurumumuz</a></li><li><a href="index.html#kariyer">Kariyer</a></li></ul></li>
+        <ul class="sub"><li><a href="kurumumuz.html">Kurumumuz</a></li><li><a href="index.html#kariyer">Kariyer</a></li></ul></li>
       <li><a href="index.html#finansman">Uzmanlığımız</a></li>
       <li><button type="button" aria-haspopup="true">Danışmanlık <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-        <ul class="sub"><li><a href="sermaye-mimarisi.html">Sermaye Mimarisi</a></li><li><a href="gelecek-planlamasi.html" aria-current="page">Gelecek Planlaması</a></li><li><a href="index.html#mimari">Aile Sermayesi Yapılandırması</a></li></ul></li>
+        <ul class="sub"><li><a href="sermaye-mimarisi.html">Sermaye Mimarisi</a></li><li><a href="gelecek-planlamasi.html" aria-current="page">Gelecek Planlaması</a></li><li><a href="aile-sermayesi-yapilandirmasi.html">Aile Sermayesi Yapılandırması</a></li></ul></li>
       <li><a href="index.html#iletisim">İletişim</a></li>
     </ul>
     <a class="nav-cta" href="index.html#iletisim">Teklif İste</a>
@@ -133,20 +134,20 @@ footer li a:hover{color:var(--acc)}
     <div class="hero-content">
       <div class="crumb"><a href="index.html#top">ORMOND</a> / Danışmanlık</div>
       <h1>Gelecek Planlaması</h1>
-      <p>Bugünün kararlarını, gelecek kuşakların hedeflerini ve kurumun devamlılığını gözeten bir yaklaşımla ele alıyoruz.</p>
+      <p>Her işletme geleceği planlar.</p>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap intro">
       <div>
-        <div class="eyebrow">Kuşaklar arası devamlılık</div>
-        <h2>Gelecek, bugünden alınan kararlarla şekillenir.</h2>
+        <div class="eyebrow">Uzun vadeli yön</div>
+        <h2>Bugünün yapısı yarının ihtiyaçlarına hazır mı?</h2>
       </div>
       <div class="intro-copy">
-        <p>İşletmeler ve aileler için gelecek planlaması, yalnızca bir sonraki adımı değil; değerlerin, sorumlulukların ve karar alma biçimlerinin zaman içinde nasıl devam edeceğini de düşünmeyi gerektirir.</p>
-        <p>ORMOND olarak mevcut yapıyı, uzun vadeli hedefleri ve kuşaklar arası beklentileri birlikte değerlendiriyoruz.</p>
-        <p>Amacımız, değişen ihtiyaçlar karşısında yön gösteren ve sürekliliği destekleyen bir planlama çerçevesi oluşturmaktır.</p>
+        <p>Çoğu plan, bugünkü koşulların gelecekte de devam edeceği varsayımı üzerine kurulur.</p>
+        <p>Oysa sermaye değişir. Piyasalar değişir. Düzenlemeler, teknoloji ve yatırımcı beklentileri değişir. Bugün doğru görünen bir yapı, yarının ihtiyaçlarını karşılamayabilir.</p>
+        <p>Bu nedenle gelecek planlamasını yalnızca kuşak geçişi veya çıkış senaryoları olarak değerlendirmiyoruz. İşletmenizin uzun vadeli yönünü etkileyebilecek senaryoları bugünden ele alıyor, mevcut yapının bu değişime ne ölçüde hazır olduğunu değerlendiriyoruz.</p>
       </div>
     </div>
   </section>
@@ -155,31 +156,31 @@ footer li a:hover{color:var(--acc)}
     <div class="wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Uzmanlık alanları</div>
-          <h2>Uzun vadeli bakışın temel başlıkları</h2>
+          <div class="eyebrow">Olası gelecek senaryoları</div>
+          <h2>Birden fazla ihtimali bugünden değerlendirmek.</h2>
         </div>
-        <p>Her ailenin ve işletmenin öncelikleri farklıdır. Planlama sürecini mevcut koşullara ve belirlenen hedeflere göre şekillendiriyoruz.</p>
+        <p>Çalışma; mevcut yapı, uzun vadeli hedefler ve olası gelecek senaryolarının birlikte değerlendirilmesiyle başlar. İyi planlanmış bir gelecek yalnızca riski azaltmaz; karar alma kapasitesini güçlendirir ve değişim dönemlerine hazırlık sağlar.</p>
       </div>
       <div class="service-grid">
         <article class="service active">
           <span class="n">01</span>
-          <h3>Kuşaklar Arası Geçiş</h3>
-          <p>Devir ve devamlılık hedeflerinin, zamanlama ve sorumluluklarla birlikte ele alınması.</p>
+          <h3>Büyüme ve Yatırım</h3>
+          <p>İşletmenin büyüme hedefleri ve yatırım ihtiyaçlarının uzun vadeli yönüyle birlikte ele alınması.</p>
         </article>
         <article class="service">
           <span class="n">02</span>
-          <h3>Aile Yönetişimi</h3>
-          <p>Aile üyelerinin rolleri, ortak öncelikleri ve karar alma yaklaşımlarının değerlendirilmesi.</p>
+          <h3>Ortaklık Değişimleri</h3>
+          <p>Ortaklık yapısındaki olası değişimlerin ve bunların işletmenin geleceğine etkilerinin değerlendirilmesi.</p>
         </article>
         <article class="service">
           <span class="n">03</span>
-          <h3>Uzun Vadeli Hedefler</h3>
-          <p>İşletmenin ve ailenin gelecek hedeflerinin mevcut yapı ve kaynaklarla birlikte planlanması.</p>
+          <h3>Uluslararası Genişleme</h3>
+          <p>Uluslararası büyüme hedeflerinin mevcut yapı ve uzun vadeli planlarla birlikte düşünülmesi.</p>
         </article>
         <article class="service">
           <span class="n">04</span>
-          <h3>Devamlılık Senaryoları</h3>
-          <p>Önemli geçiş ve değişim dönemlerine yönelik olası ihtiyaçların önceden değerlendirilmesi.</p>
+          <h3>Liderlik ve Çıkış Seçenekleri</h3>
+          <p>Liderlik dönüşümü ve çıkış seçeneklerinin tek bir stratejik çerçevede ele alınması.</p>
         </article>
       </div>
     </div>
@@ -189,7 +190,8 @@ footer li a:hover{color:var(--acc)}
     <div class="wrap cta-inner">
       <div>
         <h2>Geleceğe dair sağlam bir çerçeve,<br>bugünü anlamakla başlar.</h2>
-        <p>Uzun vadeli hedefleriniz hakkında konuşmak için bizimle iletişime geçebilirsiniz.</p>
+        <p>Hiçbir işletme geleceği kesin olarak bilemez. Ancak farklı gelecek senaryolarına hazırlanabilir. Biz geleceği tahmin etmeyiz; bugünün kararlarının gelecekte oluşturacağı etkileri değerlendirir, alternatif senaryoları analiz eder ve işletmenizin uzun vadeli yönüyle uyumlu bir yol haritası tasarlarız.</p>
+        <p>Çünkü kalıcı işletmeler yalnızca bugünü yönetmez. Geleceğe hazırlanır. <em>They prepare for what comes next.</em></p>
       </div>
       <a class="cta-link" href="index.html#iletisim">İletişime Geçin &#8594;</a>
     </div>

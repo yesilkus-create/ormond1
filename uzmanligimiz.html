@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ORMOND; işletmeler için borç, satın alma, varlık tabanlı ve reel varlık finansmanı ile ortaklık ve sermaye yapılandırmaları tasarlar.">
+<title>Uzmanlığımız | ORMOND</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf7;--ink:#202523;--mute:#646b68;--line:#e1e5de;--soft:#f1f3ee;--acc:#41634c;--deep:#202523}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.wrap{width:min(1240px,90%);margin:0 auto}
+.band{padding-block:clamp(64px,9vw,128px)}
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;width:min(1340px,90%);height:72px;margin:auto}
+.brand{display:block;flex:none;color:var(--ink)}
+.brand img{display:block;width:156px;height:26px}
+.menu{display:flex;align-items:center;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.menu li{position:relative}
+.menu a,.menu button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border:0;background:none;color:var(--ink);font:500 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.menu a:hover,.menu button:hover{color:var(--acc)}
+.menu button svg{width:10px;height:10px}
+.sub{position:absolute;top:100%;left:0;display:none;min-width:240px;margin:0;padding:8px 0;list-style:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.menu li:hover .sub,.menu li:focus-within .sub,.menu li.open .sub{display:block}
+.sub a{display:block;padding:10px 18px}
+.sub a:hover{background:var(--soft)}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;background:var(--acc);color:white;font-size:14px;text-decoration:none;white-space:nowrap}
+.nav-cta:hover{background:#324f3c}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hero{position:relative;display:flex;align-items:end;min-height:min(680px,74svh);background:var(--deep);color:#fff;isolation:isolate}
+.hero>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(8,9,10,.66),rgba(8,9,10,.18)),linear-gradient(0deg,rgba(8,9,10,.62),transparent 65%);content:""}
+.hero-content{width:min(1340px,90%);margin:0 auto;padding:100px 0 88px}
+.crumb{margin-bottom:20px;color:rgba(255,255,255,.82);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.crumb a{text-decoration:none}
+.hero h1{max-width:900px;font-size:clamp(56px,9vw,112px)}
+.hero p{max-width:720px;margin-top:22px;font-size:clamp(18px,2vw,22px);line-height:1.5}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,7vw,100px);align-items:start}
+.eyebrow{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--acc);color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.intro h2{font-size:clamp(42px,5.8vw,72px)}
+.intro-copy{padding-top:32px}
+.intro-copy p{margin-bottom:18px;color:var(--mute);font-size:17px}
+.intro-copy p:last-child{margin-bottom:0;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:500}
+.services{background:var(--soft)}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:48px}
+.section-head h2{font-size:clamp(42px,5.5vw,68px)}
+.section-head p{max-width:480px;color:var(--mute);font-size:17px}
+.expertise-list{border-top:1px solid #cdd3ca}
+.expertise{border-bottom:1px solid #cdd3ca;background:var(--bg)}
+.expertise:nth-child(even){background:#e8eee6}
+.expertise summary{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(25px,4vw,42px);cursor:pointer;list-style:none}
+.expertise summary::-webkit-details-marker{display:none}
+.expertise summary h3{margin-bottom:8px;font-size:clamp(28px,3.2vw,40px)}
+.expertise summary p{max-width:72ch;color:var(--mute)}
+.expertise-action{display:flex;flex:none;align-items:center;gap:12px;color:var(--acc);font-size:14px;font-weight:600;white-space:nowrap}
+.expertise-action span{display:grid;place-items:center;width:34px;height:34px;border:1px solid #cdd3ca;font-size:20px;font-weight:400;transition:transform .2s ease}
+.expertise[open] .expertise-action span{transform:rotate(45deg)}
+.expertise-detail{max-width:900px;padding:0 clamp(25px,4vw,42px) clamp(28px,4vw,46px);color:var(--mute)}
+.expertise-detail p{margin-top:16px}
+.cta{padding-block:clamp(64px,9vw,120px);background:var(--acc);color:#fff}
+.cta-inner{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.cta h2{max-width:760px;font-size:clamp(40px,5.5vw,68px)}
+.cta p{margin-top:16px;color:rgba(255,255,255,.78);font-size:17px}
+.founder-section{background:#e8eee6}
+.founder-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px;padding:clamp(32px,5vw,64px);border:1px solid #cdd3ca;background:var(--bg);color:var(--ink);text-decoration:none;transition:border-color .2s ease,background-color .2s ease}
+.founder-card:hover{border-color:var(--acc);background:#fff}
+.founder-card h2{max-width:780px;font-size:clamp(38px,5.4vw,66px)}
+.founder-card p{max-width:720px;margin-top:16px;color:var(--mute);font-size:17px}
+.founder-card-action{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--acc);color:var(--acc);font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .2s ease,color .2s ease}
+.founder-card-action span{font-size:20px}
+.founder-card:hover .founder-card-action{background:var(--acc);color:#fff}
+.cta-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:48px;padding:0 22px;background:#fff;color:var(--deep);font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}
+.cta-link:hover{background:var(--soft)}
+footer{background:#e8eee6;color:#535a57;font-size:15px}
+footer.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+footer .logo{height:30px;width:180px;color:var(--ink);margin-bottom:16px}
+.tagline{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;color:var(--ink);font-style:italic;margin-bottom:22px}
+footer h4{font:600 13px Inter,sans-serif;color:#646b68;margin:0 0 14px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li a{display:inline-block;padding:7px 0;text-decoration:none;color:var(--ink)}
+footer li a:hover{color:var(--acc)}
+.addr{line-height:1.8}
+.addr a{text-decoration:none;white-space:nowrap}
+.addr a:hover{color:var(--acc)}
+.addr span{white-space:nowrap}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c6c4bd;text-decoration:none;font-size:13px;font-weight:600}
+.soc a:hover{border-color:var(--ink)}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid #cfcdc6;margin-top:48px;padding-top:22px;font-size:13px;color:#646b68}
+.legal nav{display:flex;gap:18px;flex-wrap:wrap}
+.legal a{text-decoration:none}
+.legal a:hover{color:var(--ink)}
+@media(max-width:960px){
+ .menu,.nav-cta{display:none}
+ .burger{display:grid;place-items:center;margin-left:auto}
+ header.open .menu{position:absolute;top:72px;left:0;right:0;display:flex;align-items:stretch;flex-direction:column;gap:0;padding:8px 5% 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+ header.open .menu a,header.open .menu button{width:100%;justify-content:space-between}
+ header.open .sub{position:static;min-width:0;border:0;box-shadow:none;padding:0 0 6px 14px}
+ .intro,.section-head{grid-template-columns:1fr}
+ .intro-copy{padding-top:0}
+ .cta-inner{align-items:flex-start;flex-direction:column}
+ .founder-card{grid-template-columns:1fr;gap:24px}
+ .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fgrid>div:first-child{grid-column:1/-1}
+}
+@media(max-width:600px){
+ .hero{min-height:600px;min-height:min(680px,78svh)}
+ .hero-content{padding:72px 0}
+ .expertise summary{align-items:flex-start;flex-direction:column;gap:16px}
+ .fgrid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.expertise-action span{transition:none}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="nav">
+    <a class="brand" href="index.html#top" aria-label="ORMOND ana sayfa"><img src="img/ormond-logo.svg" alt="ORMOND"></a>
+    <ul class="menu" id="menu">
+      <li><button type="button" aria-haspopup="true">Ormond <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul class="sub"><li><a href="kurumumuz.html">Kurumumuz</a></li><li><a href="index.html#kariyer">Kariyer</a></li></ul></li>
+      <li><a href="uzmanligimiz.html" aria-current="page">Uzmanlığımız</a></li>
+      <li><button type="button" aria-haspopup="true">Danışmanlık <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul class="sub"><li><a href="sermaye-mimarisi.html">Sermaye Mimarisi</a></li><li><a href="gelecek-planlamasi.html">Gelecek Planlaması</a></li><li><a href="aile-sermayesi-yapilandirmasi.html">Aile Sermayesi Yapılandırması</a></li></ul></li>
+      <li><a href="index.html#iletisim">İletişim</a></li>
+    </ul>
+    <a class="nav-cta" href="index.html#iletisim">Teklif İste</a>
+    <button class="burger" id="burger" type="button" aria-label="Menüyü aç" aria-expanded="false"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="img/s1.jpg" alt="">
+    <div class="hero-content">
+      <div class="crumb"><a href="index.html#top">ORMOND</a> / Uzmanlığımız</div>
+      <h1>Uzmanlığımız</h1>
+      <p>Her finansman ihtiyacı aynı çözümü gerektirmez. İhtiyaç duyulan şey çoğu zaman daha fazla sermaye değil; işletmenin ortaklık yapısı, bilançosu ve uzun vadeli hedefleriyle uyumlu bir finansman yapısıdır.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap intro">
+      <div>
+        <div class="eyebrow">Yaklaşımımız</div>
+        <h2>Her işletme için doğru yapıyı tasarlarız.</h2>
+      </div>
+      <div class="intro-copy">
+        <p>Asıl mesele doğru aracı seçmek değil; işletmenin geleceğini taşıyacak yapıyı tasarlamaktır. Bu yüzden her projeye aynı çözümü uygulamayız.</p>
+        <p>Finansman, ortaklık ve sermaye kararlarını işletmenin bugünkü ihtiyaçlarıyla birlikte uzun vadeli hedefleri doğrultusunda değerlendiririz. İhtiyaca uygun çözüm; borç finansmanı, varlıkların değerlendirilmesi, ortaklık yapısının düzenlenmesi veya sermayenin yeniden yapılandırılması olabilir.</p>
+        <p>Doğru yapı, yalnızca bugünün ihtiyacını karşılamaz; işletmenin bir sonraki aşamasını da taşır.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Uzmanlık alanlarımız</div>
+          <h2>İşletmenin ihtiyacına uygun çözümler.</h2>
+        </div>
+        <p>Her başlığın ayrıntısını açarak çalışma alanımızı, sürecimizi ve doğru yapılandırmanın sağlayabileceği katkıyı inceleyebilirsiniz.</p>
+      </div>
+
+      <div class="expertise-list">
+        <details class="expertise">
+          <summary>
+            <div><h3>Borç Finansmanı</h3><p>Banka kredileri, kulüp kredileri, proje finansmanı ve diğer borç çözümleri.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>İşletmeler, büyüme planlarını finanse etmek, yatırımlarını gerçekleştirmek, nakit akışlarını güçlendirmek veya mevcut borç yapılarını yeniden düzenlemek için farklı finansman çözümlerine ihtiyaç duyabilir. Kullanılacak finansmanın türü kadar, nasıl yapılandırıldığı da işletmenin geleceğini doğrudan etkiler.</p>
+            <p>Çalışmalarımız, işletmenin finansal yapısının, yatırım planlarının ve finansman ihtiyacının değerlendirilmesiyle başlar. Ardından uygun finansman modeli oluşturulur, finansman kaynakları belirlenir ve gerekli bilgi ile dokümantasyon hazırlanır. Süreç boyunca kredi verenlerle yürütülen müzakereler koordine edilir ve finansman yapısı işletmenin ihtiyaçlarına uygun şekilde tamamlanır.</p>
+            <p>Borç finansmanı; işletme sermayesi ihtiyaçları, yatırım ve kapasite artırımı, proje finansmanı, uluslararası finansman çözümleri, refinansman işlemleri ve mevcut kredi yapılarının yeniden düzenlenmesi gibi birçok farklı işlemde kullanılabilir. Her işlem; vade, para birimi, teminat yapısı ve geri ödeme planı bakımından kendi koşulları içinde değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir finansman; işletmenin likiditesini korumasına, yatırım kapasitesini artırmasına ve finansal esnekliğini sürdürülebilir şekilde yönetmesine katkı sağlar. Aynı zamanda finansman maliyetlerinin, risklerin ve kredi süreçlerinin daha etkin yönetilmesine imkân verir.</p>
+          </div>
+        </details>
+
+        <details class="expertise">
+          <summary>
+            <div><h3>Satın Alma &amp; Köprü Finansmanı</h3><p>Şirket satın almaları, hisse devirleri ve geçiş dönemleri için finansman.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>Şirket satın almaları ve hisse devirlerinde, finansmanın nasıl yapılandırıldığı çoğu zaman işlemin kendisi kadar belirleyicidir. Finansmanın zamanlaması, kaynağı ve yapısı; işlemin tamamlanma sürecini ve yatırımın uzun vadeli başarısını doğrudan etkiler.</p>
+            <p>Çalışmalarımız, planlanan işlemin finansal ve ticari yapısının değerlendirilmesiyle başlar. İşleme uygun finansman modeli oluşturulur, uygun finansman kaynakları belirlenir ve gerekli bilgi ile dokümantasyon hazırlanır. Süreç boyunca finans kuruluşları, yatırımcılar ve diğer ilgili taraflarla yürütülen müzakereler koordine edilerek finansman yapısının işlemin gerekliliklerine uygun şekilde tamamlanması sağlanır.</p>
+            <p>Satın alma ve köprü finansmanı; şirket satın almaları, hisse devirleri, yönetici satın alımları (Management Buy-Out), yatırım öncesi geçiş dönemleri, refinansman öncesindeki kısa vadeli finansman ihtiyaçları ve işlem kapanışına kadar oluşan geçici sermaye gereksinimleri için kullanılabilir. Her işlem; süre, kaynak, teminat ve geri ödeme yapısı bakımından kendi dinamikleri içinde değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir finansman modeli; işlemin zamanında tamamlanmasını, mevcut likiditenin korunmasını ve yatırım sonrasında finansal esnekliğin devamını sağlar. Aynı zamanda işlem süresince ortaya çıkabilecek finansman risklerinin yönetilmesine ve taraflar arasındaki sürecin daha öngörülebilir şekilde ilerlemesine katkıda bulunur.</p>
+          </div>
+        </details>
+
+        <details class="expertise">
+          <summary>
+            <div><h3>Varlık Tabanlı Finansman</h3><p>Gayrimenkul, makine, stok ve alacakları finansman kaynağına dönüştürme.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>İşletmelerin sahip olduğu varlıklar yalnızca bilançoda yer alan değerler değildir. Doğru yapılandırıldığında; büyümeyi finanse eden, likidite sağlayan ve yeni yatırım imkânları oluşturan finansman kaynaklarına dönüşebilir.</p>
+            <p>Çalışmalarımız, işletmenin varlık yapısının ve finansman ihtiyacının değerlendirilmesiyle başlar. Finansmana konu olabilecek varlıklar analiz edilir, uygun finansman modeli oluşturulur ve gerekli bilgi ile dokümantasyon hazırlanır. Süreç boyunca finans kuruluşlarıyla yürütülen çalışmalar koordine edilerek işlem tamamlanır.</p>
+            <p>Varlık tabanlı finansman; gayrimenkuller, makine ve ekipmanlar, stoklar, ticari alacaklar ve diğer bilanço varlıkları üzerinden yapılandırılabilir. Her işlem; varlığın niteliği, değeri, nakde dönüşebilirliği ve finansman amacı dikkate alınarak kendi koşulları içinde değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir varlık tabanlı finansman modeli; işletmenin mevcut varlıklarındaki potansiyeli ortaya çıkarmasını, ilave likidite oluşturmasını ve yatırım kapasitesini artırmasını sağlar. Aynı zamanda özkaynak üzerindeki baskıyı azaltarak finansal esnekliğin korunmasına katkıda bulunur.</p>
+          </div>
+        </details>
+
+        <details class="expertise">
+          <summary>
+            <div><h3>Ortaklık Yapılandırmaları</h3><p>Yeni yatırımcı girişleri, ortaklık modelleri ve hisse organizasyonları.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>Ortaklık yapısı, yalnızca hisselerin nasıl dağıldığını değil; karar alma süreçlerini, yatırımcı ilişkilerini, yönetim yapısını ve işletmenin gelecekteki hareket alanını belirler. Doğru kurgulanmış bir ortaklık modeli, büyümeyi desteklerken taraflar arasındaki dengeyi ve uzun vadeli sürdürülebilirliği korur.</p>
+            <p>Çalışmalarımız, mevcut ortaklık yapısının, işletmenin hedeflerinin ve planlanan yatırım sürecinin değerlendirilmesiyle başlar. Ardından ortaklık modeli, sermaye yapısı ve hisse organizasyonu tasarlanır; yatırımcıların, ortakların ve diğer ilgili tarafların beklentileri dikkate alınarak süreç yapılandırılır.</p>
+            <p>Ortaklık yapılandırmaları; yeni yatırımcı girişleri, mevcut ortaklıkların yeniden düzenlenmesi, aile şirketlerinde nesiller arası geçişler, stratejik ortaklıklar, büyüme yatırımları, ortak girişimler ve sermaye organizasyonlarının yeniden tasarlanması gibi birçok farklı işlemde uygulanabilir. Her yapı; kontrol, yönetim, hisse dağılımı ve uzun vadeli hedefler doğrultusunda ayrı ayrı değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir ortaklık modeli; yatırım süreçlerini kolaylaştırır, taraflar arasındaki rol ve sorumlulukları netleştirir, karar alma mekanizmalarını güçlendirir ve işletmenin gelecekteki büyümesi için sağlam bir kurumsal temel oluşturur.</p>
+          </div>
+        </details>
+
+        <details class="expertise">
+          <summary>
+            <div><h3>Sermaye Yeniden Yapılandırması</h3><p>Mevcut borç ve sermaye yapısının düzenlenmesi, refinansman ve bilanço optimizasyonu.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>İşletmeler zaman içinde değişir. Sermaye yapılarının da aynı hızla değişebilmesi gerekir. Geçmişte doğru olan bir finansman modeli, büyüme, yatırım planları veya piyasa koşulları değiştiğinde işletmenin gelişimini sınırlandırabilir.</p>
+            <p>Çalışmalarımız, mevcut sermaye ve borç yapısının değerlendirilmesiyle başlar. Finansal yükümlülükler, vade yapısı, nakit akışı ve bilanço üzerindeki etkiler birlikte analiz edilir. Ardından işletmenin hedeflerine uygun yeni sermaye yapısı oluşturulur ve gerekli refinansman veya yeniden yapılandırma süreci planlanır.</p>
+            <p>Sermaye yeniden yapılandırması; refinansman işlemleri, mevcut kredi yapılarının yeniden düzenlenmesi, borç vadesinin yeniden planlanması, bilanço optimizasyonu, büyüme öncesi finansal hazırlıklar ve yatırım öncesi sermaye organizasyonlarının yeniden tasarlanması gibi birçok farklı durumda uygulanabilir. Her çalışma, işletmenin finansal yapısı ve uzun vadeli hedefleri doğrultusunda değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir sermaye yapısı; finansal esnekliği artırır, bilançoyu güçlendirir, finansman maliyetlerini daha etkin yönetmeye yardımcı olur ve işletmenin gelecekteki büyüme planları için daha sağlam bir finansal temel oluşturur.</p>
+          </div>
+        </details>
+
+        <details class="expertise">
+          <summary>
+            <div><h3>Reel Varlık Finansmanı</h3><p>Turizm, gayrimenkul, enerji ve diğer gelir üreten varlıklar için finansman.</p></div>
+            <span class="expertise-action">Ayrıntılar <span aria-hidden="true">+</span></span>
+          </summary>
+          <div class="expertise-detail">
+            <p>Reel varlıklar, doğru yapılandırıldığında yalnızca değer saklayan yatırımlar değil, uzun vadeli finansman sağlayabilen stratejik varlıklardır. Finansman modeli; varlığın niteliği, gelir üretme kapasitesi ve yatırım hedefleri doğrultusunda şekillendirilmelidir.</p>
+            <p>Çalışmalarımız, finansmana konu olacak varlığın, yatırım modelinin ve gelir yapısının değerlendirilmesiyle başlar. Ardından uygun finansman modeli oluşturulur, finansman kaynakları belirlenir ve yatırımın özelliklerine uygun yapı tasarlanır. Süreç boyunca finans kuruluşları, yatırımcılar ve diğer ilgili taraflarla yürütülen çalışmalar koordine edilerek işlemin tamamlanması sağlanır.</p>
+            <p>Reel varlık finansmanı; gayrimenkul geliştirme projeleri, turizm yatırımları, oteller, enerji projeleri, lojistik tesisleri, endüstriyel varlıklar ve gelir üreten diğer reel varlıkların finansmanında kullanılabilir. Her işlem; yatırımın ölçeği, gelir modeli, teminat yapısı ve finansman süresi dikkate alınarak ayrı ayrı değerlendirilir.</p>
+            <p>Doğru yapılandırılmış bir finansman modeli; yatırımın uygulanabilirliğini güçlendirir, sermaye kullanımını daha verimli hâle getirir, finansal risklerin daha etkin yönetilmesini sağlar ve varlığın uzun vadeli değer yaratma kapasitesini destekler.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="band founder-section">
+    <div class="wrap">
+      <a class="founder-card" href="girisimciler.html">
+        <div>
+          <div class="eyebrow">Yolun başında, yönü net</div>
+          <h2>Girişimciler için yeni yaklaşımımız.</h2>
+          <p>Bir şirketin sermaye, ortaklık ve sahiplik yapısı; gelecekteki büyümeyi, yatırımları ve işlemleri taşıyacak şekilde kurulmalıdır.</p>
+        </div>
+        <span class="founder-card-action">Yaklaşım sayfasını inceleyin <span aria-hidden="true">&#8594;</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta-inner">
+      <div>
+        <h2>Doğru yapı, doğru sermayeyle başlar.</h2>
+        <p>İşletmenizin ihtiyaçlarına ve uzun vadeli hedeflerine uygun finansman yapısını birlikte değerlendirelim.</p>
+      </div>
+      <a class="cta-link" href="index.html#iletisim">İletişime Geçin &#8594;</a>
+    </div>
+  </section>
+</main>
+
+<footer class="band" id="kariyer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="logo" style="height:30px;width:180px" src="img/ormond-logo.svg" alt="ORMOND">
+        <p class="tagline">Built to Endure.</p>
+        <p class="addr">Yapı Kredi Plaza, C Blok<br>Levent, İstanbul, Türkiye<br>Tel: <span>0212 347 47 50</span><br>E-posta: <a href="mailto:info@ormondhouse.com">info@ormondhouse.com</a></p>
+        <div class="soc"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X (Twitter)">X</a></div>
+      </div>
+      <div>
+        <h4>Programlar</h4>
+        <ul><li><a href="#">İşletme Destek Hizmetleri</a></li><li><a href="#">Nitelikli Yatırım Ağı</a></li><li><a href="#">Private Capital Club</a></li><li><a href="#">ORMOND Fellows</a></li></ul>
+      </div>
+      <div>
+        <h4>Özel erişim</h4>
+        <ul><li><a href="#">Mirasını İnşa Et</a></li><li><a href="#">Satılık Finansal Kurumlar</a></li><li><a href="#">Online Ödeme</a></li><li><a href="#">Login</a></li><li><a href="#">Atrium</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 ORMOND. Tüm hakları saklıdır.</span>
+      <nav><a href="#">KVKK</a><a href="#">KVKK – CCTV</a><a href="#">Çerez Politikası</a><a href="#">Gizlilik Politikası</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+const header=document.getElementById('hdr');
+const burger=document.getElementById('burger');
+burger.addEventListener('click',()=>{
+  const isOpen=header.classList.toggle('open');
+  burger.setAttribute('aria-expanded',String(isOpen));
+});
+document.querySelectorAll('#menu a').forEach(link=>link.addEventListener('click',()=>{
+  header.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+}));
+document.querySelectorAll('#menu>li>button').forEach(button=>button.addEventListener('click',()=>{
+  button.parentElement.classList.toggle('open');
+}));
+</script>
+</body>
+</html>

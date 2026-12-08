@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ORMOND'da uzun vadeli gelişim, gerçek sorumluluk ve kalıcı bir mesleki gelecek inşa edin.">
+<title>Kariyer | ORMOND</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfaf7;--ink:#202523;--mute:#646b68;--line:#e1e5de;--soft:#f1f3ee;--acc:#41634c;--deep:#202523}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.wrap{width:min(1240px,90%);margin:0 auto}
+.band{padding-block:clamp(64px,9vw,128px)}
+header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;width:min(1340px,90%);height:72px;margin:auto}
+.brand{display:block;flex:none;color:var(--ink)}
+.brand img{display:block;width:156px;height:26px}
+.menu{display:flex;align-items:center;gap:4px;margin:0 0 0 auto;padding:0;list-style:none}
+.menu li{position:relative}
+.menu a,.menu button{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;border:0;background:none;color:var(--ink);font:500 14px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.menu a:hover,.menu button:hover{color:var(--acc)}
+.menu button svg{width:10px;height:10px}
+.sub{position:absolute;top:100%;left:0;display:none;min-width:240px;margin:0;padding:8px 0;list-style:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.menu li:hover .sub,.menu li:focus-within .sub,.menu li.open .sub{display:block}
+.sub a{display:block;padding:10px 18px}
+.sub a:hover{background:var(--soft)}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;background:var(--acc);color:white;font-size:14px;text-decoration:none;white-space:nowrap}
+.nav-cta:hover{background:#324f3c}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.hero{position:relative;display:flex;align-items:end;min-height:min(700px,78svh);background:var(--deep);color:#fff;isolation:isolate}
+.hero>img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(8,9,10,.68),rgba(8,9,10,.12)),linear-gradient(0deg,rgba(8,9,10,.7),transparent 70%);content:""}
+.hero-content{width:min(1340px,90%);margin:0 auto;padding:100px 0 88px}
+.crumb{margin-bottom:20px;color:rgba(255,255,255,.82);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.crumb a{text-decoration:none}
+.hero h1{max-width:900px;font-size:clamp(54px,8.5vw,108px)}
+.hero p{max-width:740px;margin-top:22px;font-size:clamp(18px,2vw,22px);line-height:1.55}
+.story{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-height:540px}
+.story-media{position:relative;min-height:420px;background:var(--soft)}
+.story-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(42px,7vw,104px);background:var(--bg)}
+.story:nth-of-type(even) .story-copy{background:#e8eee6}
+.story--reverse .story-media{order:-1}
+.eyebrow{margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--acc);color:var(--acc);font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.story h2{margin-bottom:20px;font-size:clamp(38px,5vw,62px)}
+.story p{max-width:58ch;color:var(--mute);font-size:17px}
+.arrow-link{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;margin-top:28px;padding-bottom:7px;border-bottom:1px solid var(--acc);color:var(--acc);font-size:14px;font-weight:600;text-decoration:none}
+.arrow-link:hover{gap:16px}
+footer{background:#e8eee6;color:#535a57;font-size:15px}
+footer .wrap{width:auto;max-width:1240px}
+footer.band{padding-block:clamp(48px,7vw,112px);padding-inline:max(5vw,16px)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}
+footer .logo{display:block;height:30px;width:180px;color:var(--ink);margin-bottom:16px}
+.tagline{margin-bottom:22px;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-style:italic}
+footer h4{margin:0 0 14px;color:#646b68;font:600 13px Inter,sans-serif}
+footer ul{margin:0;padding:0;list-style:none}
+footer li a{display:inline-block;padding:7px 0;color:var(--ink);text-decoration:none}
+footer li a:hover{color:var(--acc)}
+.addr{line-height:1.8}
+.addr a{text-decoration:none;white-space:nowrap}
+.addr a:hover{color:var(--acc)}
+.addr span{white-space:nowrap}
+.soc{display:flex;gap:10px;margin-top:22px}
+.soc a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c6c4bd;font-size:13px;font-weight:600;text-decoration:none}
+.soc a:hover{border-color:var(--ink)}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:22px;border-top:1px solid #cfcdc6;color:#646b68;font-size:13px}
+.legal nav{display:flex;gap:18px;flex-wrap:wrap}
+.legal a{text-decoration:none}
+.legal a:hover{color:var(--ink)}
+@media(max-width:960px){
+ .menu,.nav-cta{display:none}
+ .burger{display:grid;place-items:center;margin-left:auto}
+ header.open .menu{position:absolute;top:72px;left:0;right:0;display:flex;align-items:stretch;flex-direction:column;gap:0;padding:8px 5% 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+ header.open .menu a,header.open .menu button{width:100%;justify-content:space-between}
+ header.open .sub{position:static;min-width:0;padding:0 0 6px 14px;border:0;box-shadow:none}
+ .story-copy{padding:clamp(32px,5vw,64px)}
+ .fgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fgrid>div:first-child{grid-column:1/-1}
+}
+@media(max-width:700px){
+ .hero{min-height:620px;min-height:min(700px,82svh)}
+ .hero-content{padding:72px 0}
+ .story{grid-template-columns:1fr;min-height:0}
+ .story-media{min-height:0;aspect-ratio:1.2}
+ .story--reverse .story-media{order:0}
+ .story-copy{padding:48px 5%}
+ .fgrid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.arrow-link{transition:none}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="nav">
+    <a class="brand" href="index.html#top" aria-label="ORMOND ana sayfa"><img src="img/ormond-logo.svg" alt="ORMOND"></a>
+    <ul class="menu" id="menu">
+      <li><button type="button" aria-haspopup="true">Ormond <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul class="sub"><li><a href="kurumumuz.html">Kurumumuz</a></li><li><a href="kariyer.html" aria-current="page">Kariyer</a></li></ul></li>
+      <li><a href="uzmanligimiz.html">Uzmanlığımız</a></li>
+      <li><button type="button" aria-haspopup="true">Danışmanlık <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+        <ul class="sub"><li><a href="sermaye-mimarisi.html">Sermaye Mimarisi</a></li><li><a href="gelecek-planlamasi.html">Gelecek Planlaması</a></li><li><a href="aile-sermayesi-yapilandirmasi.html">Aile Sermayesi Yapılandırması</a></li></ul></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+    </ul>
+    <a class="nav-cta" href="iletisim.html">Teklif İste</a>
+    <button class="burger" id="burger" type="button" aria-label="Menüyü aç" aria-expanded="false"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="1.5"/></svg></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="img/kariyer-hero.jpg" alt="">
+    <div class="hero-content">
+      <div class="crumb"><a href="index.html#top">ORMOND</a> / Kariyer</div>
+      <h1>Kalıcı olanı inşa edin.</h1>
+      <p>İyi kariyerler tesadüfen oluşmaz. Doğru yapı, doğru sorumluluk ve doğru insanlarla inşa edilir. ORMOND’da yalnızca bir kariyer değil; uzun vadeli gelişim, gerçek sorumluluk ve kalıcı bir mesleki gelecek inşa etme fırsatı sunuyoruz.</p>
+    </div>
+  </section>
+
+  <section class="story" id="ormondda-calismak">
+    <div class="story-copy">
+      <div class="eyebrow">ORMOND’da çalışmak</div>
+      <h2>Yaptığınız işin etkisini görün.</h2>
+      <p>Kariyer boyunca birçok kurumla çalışılır. Çok azı, insanın düşünme biçimini değiştirir. Biz, ORMOND’u onlardan biri olacak şekilde inşa ediyoruz. Burada üstlendiğiniz sorumluluk gerçektir ve yaptığınız işin etkisini doğrudan görürsünüz.</p>
+      <a class="arrow-link" href="#deneyimli-profesyoneller">Daha Fazlasını Keşfedin &#8594;</a>
+    </div>
+    <div class="story-media"><img src="img/kariyer-calisma.jpg" alt="Kadın profesyonel ofiste bir belge tutuyor"></div>
+  </section>
+
+  <section class="story story--reverse" id="deneyimli-profesyoneller">
+    <div class="story-copy">
+      <div class="eyebrow">Deneyimli profesyoneller</div>
+      <h2>Uzmanlığınızla daha fazlasını üretin.</h2>
+      <p>Uzmanlık, doğru ortamda daha büyük değer üretir. Kurumsal finansman ve danışmanlık alanlarında deneyimli profesyonellerle çalışıyoruz. Bizim için önemli olan pozisyon değil; uzmanlık, sağduyulu muhakeme ve birlikte değer üretebilmektir.</p>
+      <a class="arrow-link" href="iletisim.html?konu=Kariyer#iletisim-formu">Açık Pozisyonlar &#8594;</a>
+    </div>
+    <div class="story-media"><img src="img/kariyer-profesyoneller.jpg" alt="Bir grup profesyonel çalışma belgelerini birlikte inceliyor"></div>
+  </section>
+
+  <section class="story" id="uzman-agi">
+    <div class="story-copy">
+      <div class="eyebrow">Uzman ağı</div>
+      <h2>Farklı uzmanlıkları aynı platformda buluşturun.</h2>
+      <p>Kalıcı değer, tek bir uzmanlık alanıyla inşa edilmez. ORMOND, alanında iz bırakmış uzmanları bir pozisyona değil, ortak bir çalışma anlayışına davet eder. Hukuk, finans, vergi, değerleme ve sektör uzmanlarını aynı platformda buluşturarak, disiplinler arası uzmanlığın daha güçlü sonuçlar üretmesini sağlarız.</p>
+      <a class="arrow-link" href="iletisim.html?konu=Kariyer#iletisim-formu">Uzman Ağımıza Katılın &#8594;</a>
+    </div>
+    <div class="story-media"><img src="img/kariyer-uzman-agi.jpg" alt="İki profesyonel ofiste fikir alışverişinde bulunuyor"></div>
+  </section>
+
+  <section class="story story--reverse" id="mesleginizi-insa-edin">
+    <div class="story-copy">
+      <div class="eyebrow">Mesleğinizi inşa edin</div>
+      <h2>Sağlam bir başlangıç yapın.</h2>
+      <p>Her büyük kariyer, doğru bir başlangıçla inşa edilir. Yeni ruhsat almış mali müşavir ve avukatlara; gerçek müvekkiller, gerçek sorumluluk ve mesleklerini başarıyla inşa etmiş profesyonellerle birlikte çalışma fırsatı sunuyoruz. Amacımız yalnızca deneyim kazandırmak değil; bağımsız ve sürdürülebilir bir mesleki pratiğin temellerini birlikte atmaktır.</p>
+      <a class="arrow-link" href="iletisim.html?konu=Kariyer#iletisim-formu">Programa Başvurun &#8594;</a>
+    </div>
+    <div class="story-media"><img src="img/kariyer-program.jpg" alt="Deneyimli bir çalışan genç bir meslektaşına destek oluyor"></div>
+  </section>
+</main>
+
+<footer class="band" id="kariyer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img class="logo" style="height:30px;width:180px" src="img/ormond-logo.svg" alt="ORMOND">
+        <p class="tagline">Built to Endure.</p>
+        <p class="addr">Yapı Kredi Plaza, C Blok<br>Levent, İstanbul, Türkiye<br>Tel: <span>0212 347 47 50</span><br>E-posta: <a href="mailto:info@ormondhouse.com">info@ormondhouse.com</a></p>
+        <div class="soc"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X (Twitter)">X</a></div>
+      </div>
+      <div>
+        <h4>Programlar</h4>
+        <ul><li><a href="#">İşletme Destek Hizmetleri</a></li><li><a href="#">Nitelikli Yatırım Ağı</a></li><li><a href="#">Private Capital Club</a></li><li><a href="#">ORMOND Fellows</a></li></ul>
+      </div>
+      <div>
+        <h4>Özel erişim</h4>
+        <ul><li><a href="#">Mirasını İnşa Et</a></li><li><a href="#">Satılık Finansal Kurumlar</a></li><li><a href="#">Online Ödeme</a></li><li><a href="#">Login</a></li><li><a href="#">Atrium</a></li></ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 ORMOND. Tüm hakları saklıdır.</span>
+      <nav><a href="#">KVKK</a><a href="#">KVKK – CCTV</a><a href="#">Çerez Politikası</a><a href="#">Gizlilik Politikası</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+const header=document.getElementById('hdr');
+const burger=document.getElementById('burger');
+burger.addEventListener('click',()=>{
+  const isOpen=header.classList.toggle('open');
+  burger.setAttribute('aria-expanded',String(isOpen));
+});
+document.querySelectorAll('#menu a').forEach(link=>link.addEventListener('click',()=>{
+  header.classList.remove('open');
+  burger.setAttribute('aria-expanded','false');
+}));
+document.querySelectorAll('#menu>li>button').forEach(button=>button.addEventListener('click',()=>{
+  button.parentElement.classList.toggle('open');
+}));
+</script>
+</body>
+</html>

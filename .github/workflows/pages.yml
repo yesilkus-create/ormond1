@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir public
           cp *.html public/
+          cp menu.css menu.js public/
           cp -R img public/img
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3

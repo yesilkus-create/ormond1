@@ -8,6 +8,7 @@
 .menu>li.is-current>a,.menu>li.is-current>button{color:var(--acc)}
 .mega-menu{position:absolute;top:72px;left:50%;display:none;width:100vw;max-height:calc(100vh - 72px);overflow-y:auto;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 42px rgba(32,37,35,.12);transform:translateX(-50%)}
 @media(min-width:961px){
+ .menu>li[data-menu]::before{position:fixed;top:58px;right:0;left:0;height:14px;content:""}
  .menu>li:hover .mega-menu,.menu>li:focus-within .mega-menu,.menu>li.open .mega-menu{display:block}
 }
 .mega-inner{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,2fr);gap:clamp(36px,6vw,92px);width:min(1240px,90%);margin:0 auto;padding:clamp(34px,4vw,56px) 0}
